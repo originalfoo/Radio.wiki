@@ -20,7 +20,7 @@ Golf ball building. Big power drain. Used for espionage.
 
 ## Modules
 
-For radio mast (4 slots - 4 mast <only 2 can be used>, 2 data):
+For radio mast (4 slots - 4 mast __only 2 can be used__, 2 data):
 
 * Booster (mast) - boost range by one sector in given direction N,W,S,E
 * WIFI (mast) - requires digital box; provide local radio network... then use separate 'radio interface' entities to connect local circuits to radio network, possibly allowing naming of packets (eg. so receivers can choose what packets to receive)
@@ -30,7 +30,7 @@ For radio mast (4 slots - 4 mast <only 2 can be used>, 2 data):
 * Efficiency module (data) - decrease energy consumption
 * Speed module (data) - more packets per minute
 
-Listening stations (2 slot):
+Listening stations (2 data slot):
 
 * Phase tracker - increase interception of phase modulated messages
 * Decryption - increase interception of encrypted messages
@@ -45,12 +45,14 @@ Main radio branch:
   * Phase Modulation - additional carrier signal, reduce packet loss, make snooping harder
     * Digital Radio - enable packet naming, big reduction in packet loss, make snooping harder
       * WiFi - local area radio; enable 'radio interface' (IoT!) entity
+      * Advanced Radio - reduce packet loss, additional module slot
       * Encryption - eradicate packet loss, make snooping much more difficult
 
-Espionage branch:
+Espionage branch (requires Radio):
 
 * Signal Detector - detect non-allied radio/radar signals over vast area (help find enemy bases, outposts, etc)
   * Snooping - chance of intercepting non-allied messages
     * Phase Tracking - improved interception (combats phase modulation)
       * Decryption - improved interception against encrypted messages
       * Passive monitoring - make snooping stations harder to detect
+      * Advanced espionage - increase success rate, additional module slot
