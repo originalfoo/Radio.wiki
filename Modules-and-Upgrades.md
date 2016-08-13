@@ -34,7 +34,7 @@ Added to a **mast**, **snooper**, or **WiFi hub**:
 * Does _not_ affect productivity
 * Reduces risk of fire on badly damaged buildings
 
-### ![Encryption Module](img/item/modulator.png) Encryption Modules
+### ![Encryption Module](img/item/encrypt.png) Encryption Modules
 
 Added to a **transmitter mast**, the module will encrypt and decrypt your signals as they are sent across the radio network:
 
