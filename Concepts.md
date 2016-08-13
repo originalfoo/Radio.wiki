@@ -24,7 +24,7 @@ Poorly maintained buildings will operate less effectively, and may have increase
 
 ## Fire Risk
 
-A badly maintained building, especially one that has extensive upgrades, poses a fire risk.
+A badly maintained building, especially one that has extensive upgrades, poses a fire risk. It's a good idea to keep your buildings within range of a logistics network stocked with repair packs.
 
 If a fire breaks out, you'll probably want to invest in some [fire extinguisher](https://mods.factorio.com/mods/devilwarriors/extinguisher) equipment!
 
