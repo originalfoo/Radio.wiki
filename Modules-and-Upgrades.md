@@ -20,6 +20,12 @@ Added to **receiver mast** allows the mast to process your encrypted signals.
 
 * Enables receiver masts to process your encrypted transmissions
 
+### ![Efficiency Module](img/item/efficiency.png) Efficiency Module
+
+Added to a **mast**, **snooper**, or **WiFi hub**:
+
+* Reduces energy consumption, without affecting productivity
+
 ### ![Encryption Module](img/item/modulator.png) Encryption Module
 
 Added to a **transmitter mast**, the module will encrypt and decrypt your signals as they are sent across the radio network:
@@ -47,6 +53,14 @@ Added to a **transmitter mast**, the phase modulator helps overcome some of the 
 
 * Reduces packet loss by 10%
 * Hinders espionage by 10%
+
+### ![Speed Module](img/item/speed.png) Speed Module
+
+Added to a **mast**, **snooper**, or **WiFi hub**:
+
+* Increases building operation speed
+* Increases energy consumption
+* Increases risk of fire on badly damaged buildings
 
 ## Upgrades
 
