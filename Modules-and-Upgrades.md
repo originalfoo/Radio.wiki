@@ -30,7 +30,7 @@ Added to a **transmitter mast**, the module will encrypt and decrypt your signal
 
 The encryption keys are automatically sent to your other masts, and also masts owned by allies.
 
-## Passive Espionage Module
+## Passive Reception Module
 
 When added to a **snooper**, the module masks the snoopers activity:
 
