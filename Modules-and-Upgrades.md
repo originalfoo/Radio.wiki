@@ -102,11 +102,13 @@ Added to a **mast**, the floodlight does exactly what you'd expect:
 
 Added to a mast, the siren will sound and flash when triggered by a signal of your choosing.
 
-### ![WiFi Card Upgrade](img/item/wifi-card.png) WiFi Card Upgrade
+### ![WiFi Adapter Upgrade](img/item/wifi-card.png) WiFi Adapter Upgrade
 
-Added to any entity that accepts modules, the WiFi Card will connect the entity to your WiFi network:
+Added to any building with a WiFi adapter slot (appears at bottom of the buildings' info dialog):
 
-* Allows signals to be sent to and received from the entity
+* Connects building to WiFi network
+* Signals sent by building are also sent via WiFi
+* Signals can be sent to the building via WiFi (limited support)
 
 Note: Has no effect on masts (use WiFi WAN Upgrade instead).
 
