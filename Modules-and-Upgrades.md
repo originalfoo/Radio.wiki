@@ -9,6 +9,12 @@ Note: Some [Research](Research) also improves existing features, acting like a s
 
 ## Modules
 
+Note:
+
+1. Adding multiple modules of the same type increases the effect.
+2. Buildings have a limited number of module slots, but you can get more via [Research](Research).
+3. Productivity modules have no effect on buildings from this mod
+
 ### ![Decryption Module](img/item/decrypt.png) Decryption Modules
 
 Added to a **snooper**, your spies will attempt to hack encrypted enemy signals to expose their contents:
