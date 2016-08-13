@@ -11,12 +11,17 @@ Icons:
 
 Tech icons:
 
-* Phase Modulation - [Waveform Lines by Dust](http://kineme.net/composition/dust/waveformlines)
-* Decryption - [Steampunk Calculator by Yereverluvinuncleber](http://yereverluvinuncleber.deviantart.com/art/Steampunk-Calculator-Icon-329588699)
-* Encryption - [Steampunk Terminal by MSV](http://imgfave.com/view/50887)
 * Radio Mast - [Dieselpunk 3G Wireless Icon by Yereverluvinuncleber](http://yereverluvinuncleber.deviantart.com/art/Dieselpunk-3G-Wireless-Icon-287743358)
-* Passive Espionage - [Steampunk CPU Gauge Icon by Yereverluvinuncleber](http://yereverluvinuncleber.deviantart.com/art/Steampunk-CPU-Gauge-Icon-289931884)
+* Phase Modulation - [Steampunk Phopteron HAL Icon by Yereverluvinuncleber](http://yereverluvinuncleber.deviantart.com/art/Steampunk-Phopteron-HAL-Icon-528458659)
+* Digital Radio - [Steampunk CPU/GPU Thermometer icon by Yereverluvinuncleber](http://yereverluvinuncleber.deviantart.com/art/Steampunk-CPU-GPU-Thermometer-icon-359429610)
+* Advanced Radio - [Steampunk CPU Performance Icon by Yereverluvinuncleber](http://yereverluvinuncleber.deviantart.com/art/Steampunk-CPU-Performance-Icon-310821592)
+* WiFI Network - [Steampunk Ticker Machine Virtuemart Shop Icon by Yereverluvinuncleber](http://yereverluvinuncleber.deviantart.com/art/Steampunk-Ticker-Machine-Virtuemart-Shop-Icon-285532154)
+* Encryption - [Steampunk Terminal by MSV](http://imgfave.com/view/50887)
+* Snooping - [Steampunk Opera Browser Icon by Yereverluvinuncleber](http://yereverluvinuncleber.deviantart.com/art/Steampunk-Opera-Browser-Icon-311090312)
 * Triangulation - [Steampunk Safari Icon by Yereverluvinuncleber](http://yereverluvinuncleber.deviantart.com/art/Steampunk-Safari-Icon-285946317)
+* Espionage - [Steampunk Task Manager Icon by Yereverluvinuncleber](http://yereverluvinuncleber.deviantart.com/art/Steampunk-Task-Manager-Icon-305254273)
+* Passive Espionage - [Steampunk CPU Gauge Icon by Yereverluvinuncleber](http://yereverluvinuncleber.deviantart.com/art/Steampunk-CPU-Gauge-Icon-289931884)
+* Decryption - [Steampunk Calculator by Yereverluvinuncleber](http://yereverluvinuncleber.deviantart.com/art/Steampunk-Calculator-Icon-329588699)
 
 Problem solving:
 
