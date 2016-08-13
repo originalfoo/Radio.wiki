@@ -8,7 +8,9 @@ If you want immediate data transmission, it's still more effective to use the wi
 
 ## Espionage
 
-In MP games, the snooper building allows you to spy on enemy radio transmissions. In future releases, you might even be able to hack enemy bases and cause mayhem!
+In MP games, the snooper building allows you to gather intel on your enemies. You will be able to detect their radio and radar signals, and even uncover locations of their bases on the map. As research progresses, you'll be able to intercept and decode their transmissions to see what information they are sending.
+
+Future plans: Hacking enemy bases / robots / logistics, launching robot armies to attack enemies.
 
 ## Wear and Tear
 
