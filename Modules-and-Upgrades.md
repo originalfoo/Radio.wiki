@@ -9,7 +9,7 @@ Note: Some [Research](Research) also improves existing features, acting like a s
 
 ## Modules
 
-### ![Decryption Module](img/item/decrypt.png) Decryption Module
+### ![Decryption Module](img/item/decrypt.png) Decryption Modules
 
 Added to a **snooper**, your spies will attempt to hack encrypted enemy signals to expose their contents:
 
@@ -20,13 +20,15 @@ Added to **receiver mast** allows the mast to process your encrypted signals.
 
 * Enables receiver masts to process your encrypted transmissions
 
-### ![Efficiency Module](img/item/efficiency.png) Efficiency Module
+### ![Efficiency Module](img/item/efficiency.png) Efficiency Modules
 
 Added to a **mast**, **snooper**, or **WiFi hub**:
 
-* Reduces energy consumption, without affecting productivity
+* Reduces energy consumption
+* Does _not_ affect productivity
+* Reduces risk of fire on badly damaged buildings
 
-### ![Encryption Module](img/item/modulator.png) Encryption Module
+### ![Encryption Module](img/item/modulator.png) Encryption Modules
 
 Added to a **transmitter mast**, the module will encrypt and decrypt your signals as they are sent across the radio network:
 
@@ -35,7 +37,7 @@ Added to a **transmitter mast**, the module will encrypt and decrypt your signal
 
 The encryption keys are automatically sent to your other masts, and also masts owned by allies.
 
-### Passive Reception Module
+### Passive Reception Modules
 
 When added to a **snooper**, the module masks the snoopers activity:
 
@@ -47,14 +49,14 @@ When added to a **receiver** mast, the module hides it from snoopers:
 
 Note: Has no effect on transmitter masts.
 
-### ![Phase Modulator Module](img/item/modulator.png) Phase Modulator Module
+### ![Phase Modulator Module](img/item/modulator.png) Phase Modulator Modules
 
 Added to a **transmitter mast**, the phase modulator helps overcome some of the atmospheric interference on Nauvis:
 
 * Reduces packet loss by 10%
 * Hinders espionage by 10%
 
-### ![Speed Module](img/item/speed.png) Speed Module
+### ![Speed Module](img/item/speed.png) Speed Modules
 
 Added to a **mast**, **snooper**, or **WiFi hub**:
 
