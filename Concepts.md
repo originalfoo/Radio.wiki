@@ -1,5 +1,15 @@
 In addition to vanilla game concepts, such as power loss, this mod applies the following additional concepts to its buildings...
 
+## Periodic Transmission
+
+Unlike the circuit and logistics networks, which constantly send data in realtime, devices in the radio network send snapshots of their signals a few times per minute. This is because the radio network is primarily designed for long-distance telemetry of large amounts of information (often including signals from dozens of circuits later in the game).
+
+If you want immediate data transmission, it's still more effective to use the wired connections of the circuit network, or rely on the logistics network. The radio network should primarily be used for long-range data transfer (eg. between outposts, or between allies in MP games).
+
+## Espionage
+
+In MP games, the snooper building allows you to spy on enemy radio transmissions. In future releases, you might even be able to hack enemy bases and cause mayhem!
+
 ## Wear and Tear
 
 Your buildings will deteriorate over time based on the following factors:
@@ -18,7 +28,13 @@ If a fire breaks out, you'll probably want to invest in some [fire extinguisher]
 
 ## Packet Loss
 
-Atmospheric conditions on Nauvis cause varying amounts of data to be lost from transmissions. Modules, upgrades and research all help to reduce, and ultimately eradicate the packet loss.
+When information is transmitted over your radio network, there is a chance that some information will be lost. There are a number of factors which affect packet loss:
+
+* Atmospheric conditions on Nauvis make radio transmission difficult
+* If transmitter masts are too close to one another, they will cause interference
+* If masts, hubs, etc., are damaged or overheating, they are more likely to suffer packet loss
+
+Modules, upgrades and research all help to reduce, and ultimately eradicate, the packet loss.
 
 ## Building Upgrades
 
