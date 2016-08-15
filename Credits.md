@@ -8,6 +8,7 @@ Icons:
 * Modulation icon - [Sound Wave by Rabee Balakrishnan](https://thenounproject.com/search/?q=frequencies&i=122820)
 * Digital icon - [Pulse wave by Marco Galtarossa](https://thenounproject.com/term/pulse-wave/385871/)
 * Encryption icon - [Lock by Gregor Črešnar](https://thenounproject.com/term/lock/367832/)
+* RFI Suppressor icon - [Simplify by Chameleon Design](https://thenounproject.com/search/?q=smooth&i=340976)
 
 Tech icons:
 
