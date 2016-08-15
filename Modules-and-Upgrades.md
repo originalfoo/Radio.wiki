@@ -49,7 +49,7 @@ When added to masts and bridges, increases temperature and the risk of fire.
 
 Add to masts to give them a new FM (green) analog service that's more reliable than the AM (red) service.
 
-### ![Digital Radio Upgrade](img/item/digital.png) Digital Radio Upgrade
+### ![Digital Multicast Upgrade](img/item/digital.png) Digital Multicast Upgrade
 
 Upgrades a mast to add a new digital (blue) service, but also increases temperature and risk of fire.
 
