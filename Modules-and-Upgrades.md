@@ -45,7 +45,7 @@ When added to masts and bridges, increases temperature and the risk of fire.
 
 ## Upgrades
 
-### ![Frequency Modulator Module](img/item/modulator.png) Frequency Modulation Modules
+### ![Frequency Modulator Upgrade](img/item/modulator.png) Frequency Modulation Upgrade
 
 Add to masts to give them a new FM (green) analog service that's more reliable than the AM (red) service.
 
